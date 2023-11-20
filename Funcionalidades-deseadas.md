@@ -1,0 +1,11 @@
+- Poder elegir numbers o iconos
+- Elegir numero de jugadores o en solitario
+- Elegir cuantas cartas por cuadricula
+- puede haber una puntuacion (intentos)
+- podria haber un limite en el numero de tiradas
+- poder reiniciar el juego tal cual
+- poder volver a configurar el juego
+- interesante que desaparezcan las cartas en vez que se queden (podria ser configurable)
+- al acabar el juego, tiene que haber una interfaz acorde y comoda para reiniciarlo
+- Guardar tu puntuacion maxima en el navegador o en un API
+

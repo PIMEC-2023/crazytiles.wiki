@@ -19,3 +19,6 @@
 - podemos añadir sonidos
 - poder poner pantalla completa
 - pensar en la accesibilidad del juego, en formato de colores y sonidos
+- animaciones: nos gustan las del juego https://www.eslgamesplus.com/esl-action-verbs-memory-vocabulary-games-for-elementary-esl/ y sus sonidos, pero en todo caso, deberíamos poder mutearlo en cualquier momento
+- ser capaces de definir imagen + concepto como el juego anterior, para modo apredizaje
+

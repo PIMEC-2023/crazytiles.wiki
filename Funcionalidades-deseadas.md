@@ -18,3 +18,4 @@
 - como deshabiliar en Bing la busqueda de imagenes cuando dejamos el raton por encima
 - podemos añadir sonidos
 - poder poner pantalla completa
+- pensar en la accesibilidad del juego, en formato de colores y sonidos

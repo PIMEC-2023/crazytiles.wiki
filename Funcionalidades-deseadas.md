@@ -19,6 +19,10 @@
 - podemos añadir sonidos
 - poder poner pantalla completa
 - pensar en la accesibilidad del juego, en formato de colores y sonidos
+   - Guiar al usuario por la app
+   - Asociar cada tecla , segun la disposicion del teclado, con una carta en concreto
+   - A medida que te mueves el cursor, te diga en que fila y columna estas
+   - Simplemente pasando el raton encima de la carta, ya te diga el numero de carta y/o fila y columna.
 - animaciones: nos gustan las del juego https://www.eslgamesplus.com/esl-action-verbs-memory-vocabulary-games-for-elementary-esl/ y sus sonidos, pero en todo caso, deberíamos poder mutearlo en cualquier momento
 - ser capaces de definir imagen + concepto como el juego anterior, para modo apredizaje
 

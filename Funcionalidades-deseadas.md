@@ -10,6 +10,7 @@
    - elegir la cuadricula
    - dejar al usuario elegir filas y columnas
    - paleta de colores
+   - en parjeas, o contra el ordenador, poder elegir si tras acertar continuar o pasar turno
 - interesante que desaparezcan las cartas en vez que se queden (podria ser configurable)
 - al acabar el juego, tiene que haber una interfaz acorde y comoda para reiniciarlo
 - Guardar tu puntuacion maxima en el navegador o en un API

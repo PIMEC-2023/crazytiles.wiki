@@ -16,4 +16,4 @@
 - poder subir un conjunto de fotos y usarlas como cartas
 - como deshabiliar en Bing la busqueda de imagenes cuando dejamos el raton por encima
 - podemos añadir sonidos
-
+- poder poner pantalla completa
